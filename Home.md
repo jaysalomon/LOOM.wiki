@@ -13,6 +13,7 @@ Welcome to the LOOM wiki. LOOM is currently ~95% theory and ~5% implementation. 
 - Actionable tasks: [[priority-tasks.md|Priority Tasks]]
 - Using AI tools with LOOM: [[AI Development Guide]]
 - Key terms and definitions: [[Glossary]]
+ - Core concept: [[key-insight.md|Hyperedges Are Processors]]
 
 > LOOM is feasible: the theory maps to implementable modules. See [[feasibility-and-roadmap.md|Feasibility & Roadmap]] for milestones and how to help.
 
@@ -21,6 +22,7 @@ Welcome to the LOOM wiki. LOOM is currently ~95% theory and ~5% implementation. 
 - [[getting-started.md|Getting Started]] — build instructions and current limitations
 - [[syntax-reference.md|Syntax Reference]] — core language constructs and EBNF
 - [[operators.md|Operators]] — operator definitions and examples
+- [[key-insight.md|Key Insight: Hyperedges Are Processors]] — the Levi-transform view that powers LOOM
 - [[implementation-status.md|Implementation Status]] — honest status, priorities, and gaps
 - [[priority-tasks.md|Priority Tasks]] — bite-sized items to pick up
 - [[theory-to-implementation.md|Theory → Implementation Map]] — from math to modules
