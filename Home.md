@@ -8,7 +8,7 @@ Welcome to the LOOM wiki. LOOM is currently ~95% theory and ~5% implementation. 
 
 ## Start here
 
-- Theory overview: read the main paper/source: [loom_complete_documentation.tex](https://github.com/jaysalomon/LOOM/blob/main/loom_complete_documentation.tex)
+ - Theory overview: read the main paper/source: [loom_complete_documentation.pdf](https://github.com/jaysalomon/LOOM/blob/main/loom_complete_documentation.pdf)
 - What works vs. what doesn’t: [[implementation-status.md|Implementation Status]]
 - Actionable tasks: [[priority-tasks.md|Priority Tasks]]
 - Using AI tools with LOOM: [[AI Development Guide]]
@@ -19,7 +19,8 @@ Welcome to the LOOM wiki. LOOM is currently ~95% theory and ~5% implementation. 
 ## Practical docs
 
 - [[getting-started.md|Getting Started]] — build instructions and current limitations
-- [[syntax-reference.md|Syntax Reference]] — draft language reference
+- [[syntax-reference.md|Syntax Reference]] — core language constructs and EBNF
+- [[operators.md|Operators]] — operator definitions and examples
 - [[implementation-status.md|Implementation Status]] — honest status, priorities, and gaps
 - [[priority-tasks.md|Priority Tasks]] — bite-sized items to pick up
 - [[theory-to-implementation.md|Theory → Implementation Map]] — from math to modules

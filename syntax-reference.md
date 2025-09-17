@@ -34,8 +34,7 @@ weave node_name {
 | `<~>` | Bidirectional connection | `a <~> b: 0.5` |
 | `~>` | Unidirectional connection | `a ~> b: 0.3` |
 | `<=>` | Equivalence (same node, different views) | `a <=> b` |
-| `^` | Abstraction/hierarchy | `instances ^ concept` |
-| `⊗` | Contextual modulation | `pattern ⊗ context` |
+| `^` | Abstraction/hierarchy | `{instances} ^ concept` |
 
 ## Temporal Operators
 
@@ -43,7 +42,6 @@ weave node_name {
 |----------|---------|---------|
 | `~>` | Evolution toward | `x ~> 5 over 10_seconds` |
 | `@>` | Sudden transition | `state @> new_state` |
-| `≈>` | Stochastic evolution | `value ≈> target` |
 | `↝` | Decay toward | `activation ↝ 0.0` |
 | `↟` | Growth toward | `connection ↟ 1.0` |
 | `⟳` | Cyclic evolution | `phase ⟳ [0, 2π]` |
@@ -66,9 +64,9 @@ evidence €supports€ hypothesis
 
 ### Temporal Domain (µ...µ)
 ```loom
-event1 µbefore¶ event2
-action µduring¶ context
-cause µprecedes¶ effect
+event1 µbeforeµ event2
+action µduringµ context
+cause µprecedesµ effect
 ```
 
 ### Social Domain (∫...∫)
@@ -190,3 +188,37 @@ topology SimpleMind {
 ## Note on Implementation
 
 ⚠️ **IMPORTANT**: This syntax is currently not parseable. The parser implementation is needed before any of these examples can run. See [Implementation Status](./implementation-status.md) for current limitations.
+
+## Minimal Grammar (EBNF, proposed)
+
+```
+program        = { stmt } ;
+
+stmt           = weave_stmt | hyperedge_stmt | evolve_stmt | context_stmt | topology_stmt | pattern_stmt ;
+
+weave_stmt     = "weave" ident "{" { connect_line } "}" ;
+connect_line   = ( ident | ident_list ) operator target [ ":" number ] ;
+operator       = "<~>" | "~>" | "<=>" | "^" ;
+ident_list     = "{" ident { "," ident } "}" ;
+target         = ident | ident_list ;
+
+hyperedge_stmt = ident_list "~>" ident ;
+
+evolve_stmt    = "evolve" ident "{" evolve_body "}" ;
+evolve_body    = "when:" expr "," "transform:" transform "," "rate:" expr ;
+transform      = ident "~>" ident ;
+
+context_stmt   = "context" ident "{" { context_entry } [ modulates ] "}" ;
+context_entry  = ident ":" number "," ;
+modulates      = "modulates" "{" { lens_ident ":" ("amplify" | "dampen") "when" expr "," } "}" ;
+lens_ident     = "¥" ident "¥" | "€" ident "€" | "µ" ident "µ" ;
+
+topology_stmt  = "topology" ident "{" { stmt } "}" ;
+pattern_stmt   = "pattern" ident "{" { stmt } "}" ;
+
+expr           = /* implementation-defined, start with simple comparisons and arithmetic */ ;
+ident          = /[A-Za-z_][A-Za-z0-9_]*/ ;
+number         = /[0-9]+(\.[0-9]+)?/ ;
+```
+
+This grammar is a starting point for the parser implementation and will evolve with real-world usage.

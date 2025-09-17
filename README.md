@@ -1,6 +1,6 @@
 # LOOM Wiki
 
-This wiki contains practical guides and documentation for the LOOM project. For complete theoretical foundations, see the [master LaTeX document](../loom_complete_documentation.tex).
+This wiki contains practical guides and documentation for the LOOM project. For complete theoretical foundations, see the [theory PDF](../loom_complete_documentation.pdf).
 
 ## Quick Navigation
 
@@ -37,5 +37,5 @@ This wiki contains practical guides and documentation for the LOOM project. For 
 ## Quick Links
 - [Main README](../README.md)
 - [Honest Status](../HONEST_STATUS.md)
-- [Theory Document (LaTeX)](../loom_complete_documentation.tex)
+- [Theory (PDF)](../loom_complete_documentation.pdf)
 - [Examples](../examples/)
