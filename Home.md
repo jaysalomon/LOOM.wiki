@@ -14,6 +14,8 @@ Welcome to the LOOM wiki. LOOM is currently ~95% theory and ~5% implementation. 
 - Using AI tools with LOOM: [[AI Development Guide]]
 - Key terms and definitions: [[Glossary]]
 
+> LOOM is feasible: the theory maps to implementable modules. See [[feasibility-and-roadmap.md|Feasibility & Roadmap]] for milestones and how to help.
+
 ## Practical docs
 
 - [[getting-started.md|Getting Started]] — build instructions and current limitations
