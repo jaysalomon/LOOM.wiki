@@ -23,6 +23,8 @@ Welcome to the LOOM wiki. LOOM is currently ~95% theory and ~5% implementation. 
 - [[syntax-reference.md|Syntax Reference]] — core language constructs and EBNF
 - [[operators.md|Operators]] — operator definitions and examples
 - [[key-insight.md|Key Insight: Hyperedges Are Processors]] — the Levi-transform view that powers LOOM
+- [[semantic-contract.md|Semantic Contract]] — syntax-agnostic meaning and update rules
+- [[intermediate-representation.md|Intermediate Representation (IR)]] — stable target for any surface syntax
 - [[implementation-status.md|Implementation Status]] — honest status, priorities, and gaps
 - [[priority-tasks.md|Priority Tasks]] — bite-sized items to pick up
 - [[theory-to-implementation.md|Theory → Implementation Map]] — from math to modules
