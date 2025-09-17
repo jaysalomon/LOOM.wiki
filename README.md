@@ -1,6 +1,6 @@
 # LOOM Wiki
 
-This wiki contains practical guides and documentation for the LOOM project. For complete theoretical foundations, see the [theory PDF](../loom_complete_documentation.pdf).
+This wiki contains practical guides and documentation for the LOOM project. For complete theoretical foundations, see the [LOOM Theory Documentation](../docs/theory/).
 
 ## Quick Navigation
 
@@ -8,25 +8,27 @@ This wiki contains practical guides and documentation for the LOOM project. For 
 - [Installation](./getting-started.md#installation)
 - [Building from Source](./getting-started.md#building-from-source)
 - [First Program](./getting-started.md#first-program)
+- **[Working Demos](./working-demos.md)** - Actual runnable demonstrations!
 
 ### 📖 Language Guide
-- [Core Concepts](./core-concepts.md)
+- [Key Insight: Hyperedges Are Processors](./key-insight.md)
 - [Syntax Reference](./syntax-reference.md)
 - [Operators](./operators.md)
-- [Examples](./examples.md)
+- [Theory to Implementation](./theory-to-implementation.md)
 
 ### 🔧 Implementation
-- [Current Status](./implementation-status.md)
-- [Architecture](./architecture.md)
-- [Roadmap](./roadmap.md)
+- **[Current Status](./implementation-status.md)** - Now ~15% complete!
+- [Working Demos](./working-demos.md) - See what actually runs
+- [Semantic Contract](./semantic-contract.md) - Core mathematical semantics
+- [Intermediate Representation](./intermediate-representation.md) - Syntax-agnostic IR
+- [Feasibility & Roadmap](./feasibility-and-roadmap.md)
 
 ### 🤝 Contributing
-- [How to Contribute](./contributing-guide.md)
+- [How to Contribute](../CONTRIBUTING.md)
 - [Priority Tasks](./priority-tasks.md)
-- [Development Setup](./development-setup.md)
+- [AI Development Guide](./AI-development-guide.md)
 
 ### 📊 Reference
-- [API Documentation](./api-reference.md)
 - [FAQ](./faq.md)
 - [Glossary](./glossary.md)
 
@@ -37,5 +39,5 @@ This wiki contains practical guides and documentation for the LOOM project. For 
 ## Quick Links
 - [Main README](../README.md)
 - [Honest Status](../HONEST_STATUS.md)
-- [Theory (PDF)](../loom_complete_documentation.pdf)
+- [Theory Documentation](../docs/theory/)
 - [Examples](../examples/)
